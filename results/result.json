@@ -1,0 +1,17 @@
+{
+ "name": "fus4_mvx_net",
+ "group": "P4_FUSION3D",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, above the wrong-frame reference",
+ "metric": "val mAP (3 classes, centre distance < 1 m)",
+ "value": 0.8587,
+ "chance": 0.0002,
+ "first10_loss": 2.28805,
+ "last10_loss": 0.70061,
+ "gpu_h": 0.104,
+ "gpu": "1",
+ "seed": 777,
+ "date": "2026-12-29 10:51",
+ "notes": "MVX-Net PointFusion (Sindagi et al. 2019): image features at the projected points joined to the point features before voxelisation; class AP [0.946, 0.828, 0.802]; with the image of another frame 0.0819; 10000 steps, batch 8; LiDAR only, same steps 0.8267 [0.932, 0.799, 0.749] (information, not part of the verdict); peak VRAM 2.3 GiB; seed 777"
+}
